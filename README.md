@@ -8,7 +8,7 @@ Currently designing AI-powered email and identity security products at [**Red Si
 
 ## 🤝 Looking to collaborate on
 
-- Open source projects, particularly in cybersecurity and developer tools
+- Open source projects, particularly in cybersecurity, OSINT and developer tools
 - Design systems
 
 ## 🛠️ What I can help with
