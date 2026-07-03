@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Tetiana (Tia) 👋
 
-<!--
-**tia-sydorenko/tia-sydorenko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Product Designer with 6 years of experience building enterprise software across cybersecurity, AI, and critical infrastructure, including utilities and defence.
 
-Here are some ideas to get you started:
+I focus on making complex, data-dense, compliance-first products intuitive without sacrificing depth.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently designing AI-powered email and identity security products at [**Red Sift**](https://redsift.com/pulse-platform/ondmarc).
+
+## 🤝 Looking to collaborate on
+
+- Open source projects, particularly in cybersecurity and developer tools
+- Design systems
+
+## 🛠️ What I can help with
+
+- Product & feature design (0 → 1), from discovery to implementation
+- Frontend implementation (React, MUI, Tailwind CSS, shadcn/ui)
+- Experiment design and A/B testing
+- Product analytics and UX insights (Mixpanel, Hotjar)
+- Building and maintaining design systems & UI kits
+- Landing pages and marketing websites (HTML/CSS)
+
+## 📫 Let's connect
+
+- LinkedIn: https://www.linkedin.com/in/tia-sydorenko/
+- Email: tetiana.sydorenko.ux@gmail.com
